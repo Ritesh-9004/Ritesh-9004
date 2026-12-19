@@ -35,19 +35,19 @@
 <tr>
 <td>
 
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ritesh-9004&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ritesh-9004&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub Stats">
 
 </td>
 
 <td>
 
-<img width="100px" src="https://octodex.github.com/images/original.png">
+<img width="100" src="https://octodex.github.com/images/original.png" alt="Octocat">
 
 </td>
 
 <td>
 
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ritesh-9004&layout=compact&theme=tokyonight&hide_border=true">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=Ritesh-9004&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
 
 </td>
 </tr>
@@ -59,17 +59,9 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ritesh-9004&theme=tokyonight&utcOffset=5.5">
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ritesh-9004&theme=tokyonight&utcOffset=5.5" alt="Productive Time">
 
-<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ritesh-9004&theme=tokyonight">
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ritesh-9004&theme=tokyo-night&hide_border=true">
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ritesh-9004&theme=tokyonight" alt="Most Commit Language">
 
 </div>
 
@@ -77,10 +69,17 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Ritesh-9004&theme=tokyonight&hide_border=true">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ritesh-9004&theme=tokyo-night&hide_border=true" alt="Activity Graph">
 
 </div>
 
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Ritesh-9004&theme=tokyonight&hide_border=true" alt="Streak Stats">
+
+</div>
 ---
 
 # 🐍 Contribution Snake
